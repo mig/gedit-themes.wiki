@@ -1,3 +1,5 @@
+h2. GEdit Themes
+
 This is a collection of gtksourceview-2 source highlighting themes for gnome editors like gedit.  The railscasts one was created by me, the others I've gathered from around the internet.  Feel free to use them in any manner.  If you would like to contribute your own, just let me know!
 
 Enjoy!
